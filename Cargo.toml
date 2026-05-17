@@ -1,0 +1,10 @@
+[package]
+name = "cozy-game"
+version = "0.1.0"
+edition = "2024"
+
+[profile.dev.package."*"]
+opt-level = 3
+
+[dependencies]
+bevy = "0.18.1"
